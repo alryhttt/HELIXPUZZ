@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Puzzle Épuré</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Le conteneur magique qui va couper le bas */
+        .puzzle-clipper {
+            width: 95%;
+            max-width: 1000px;
+            height: 550px; /* On réduit la hauteur ici pour masquer le bas (ajustable) */
+            overflow: hidden; /* Tout ce qui dépasse est caché */
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background: white;
+            border: 1px solid #ddd;
+        }
+
+        .puzzle-clipper iframe {
+            width: 100%;
+            height: 600px; /* L'iframe garde sa hauteur d'origine */
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="puzzle-clipper">
+        <iframe 
+            src="https://www.jigsawplanet.com/?rc=play&amp;pid=2a1db9ac7be1&amp;view=iframe" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
